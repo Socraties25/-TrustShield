@@ -9,5 +9,5 @@ git init
 git add .
 git commit -m "TrustShield - First Commit"
 git branch -M main
-git remote add origin https://github.com/UNGA-USERNAME/TrustShield.git
+git remote add origin https://github.com/socraties/TrustShield.git
 git push -u origin main
